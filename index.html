@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ayo Giat Belajar 💙</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #4facfe, #ffffff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      width: 300px;
+      position: relative;
+    }
+
+    h1 {
+      color: #0077ff;
+    }
+
+    p {
+      color: #333;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      position: relative;
+      height: 100px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      position: absolute;
+      transition: 0.3s;
+    }
+
+    #yesBtn {
+      background-color: #0077ff;
+      color: white;
+      left: 30px;
+      top: 30px;
+    }
+
+    #noBtn {
+      background-color: #cccccc;
+      color: black;
+      left: 150px;
+      top: 30px;
+    }
+
+    #message {
+      margin-top: 20px;
+      font-weight: bold;
+      color: #0077ff;
+    }
+
+    .sticker {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="sticker">📚✨💙</div>
+  <h1>Ayo Giat Belajar!</h1>
+  <p>Belajar itu penting untuk masa depanmu 😊</p>
+
+  <div class="buttons">
+    <button id="yesBtn">Oke 👍</button>
+    <button id="noBtn">Tidak 😅</button>
+  </div>
+
+  <div id="message"></div>
+</div>
+
+<script>
+  const yesBtn = document.getElementById("yesBtn");
+  const noBtn = document.getElementById("noBtn");
+  const message = document.getElementById("message");
+
+  yesBtn.addEventListener("click", () => {
+    message.innerHTML = "Mantap! 💙 Kamu hebat karena mau belajar! Terus semangat ya! 📚✨";
+  });
+
+  noBtn.addEventListener("mouseover", () => {
+    const container = document.querySelector(".buttons");
+    const maxX = container.clientWidth - noBtn.offsetWidth;
+    const maxY = container.clientHeight - noBtn.offsetHeight;
+
+    const randomX = Math.random() * maxX;
+    const randomY = Math.random() * maxY;
+
+    noBtn.style.left = randomX + "px";
+    noBtn.style.top = randomY + "px";
+  });
+</script>
+
+</body>
+</html>
